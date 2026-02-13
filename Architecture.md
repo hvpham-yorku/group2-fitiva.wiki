@@ -4,6 +4,7 @@
 
 Fitiva follows a **three-tier architecture** with clear separation of concerns:
 
+```bash
 ┌─────────────────┐
 │ Frontend │ Next.js (Port 3000)
 │ React + TS │ - UI Components
@@ -22,3 +23,4 @@ Fitiva follows a **three-tier architecture** with clear separation of concerns:
 │ Database │ MySQL (Port 3307)
 │ Relational │ - User Data
 └─────────────────┘ - Workout Plans
+```
