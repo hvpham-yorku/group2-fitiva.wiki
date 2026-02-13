@@ -1,28 +1,36 @@
 # Setup & Installation
 
+## Prerequisites
+- Docker Desktop installed and running
+- Git installed
+- Ports 3000, 8000, and 3307 available on localhost
+
+---
+
 ## Quick Start
 
 ### 1. Clone & Checkout
 ```bash
 git clone https://github.com/hvpham-yorku/project-group-2-fitiva.git
 cd project-group-2-fitiva
-git checkout ITR1
+```
 
-2. Start with Docker
-bash
-docker-compose up --build
-3. Access
-Frontend: http://localhost:3000
+### 2. Start with Docker
+`docker-compose up --build`
+Wait for all services to start. You should see containers db, backend(:8000), frontend(:3000) running.
 
-Backend: http://localhost:8000
+### 3. Initialize Database (First Time Only)
+Open a new terminal and run:
+```bash
+# Apply database migrations
+docker-compose exec backend python manage.py migrate
+```
 
-Test the App
-Signup: Visit /signup, create trainer account
+### 4. Verify Setup
+```bash
+# Check backend is responding
+curl http://localhost:8000/api/auth/csrf/
 
-Profile: Complete fitness profile
-
-Create Program: Add workout with exercises
-
-Browse: View programs at /trainer-programs
-
-Dark Mode: Toggle theme from settings
+# Check frontend is running
+You can simply go to http://localhost:3000 on ur browser.
+```
