@@ -13,11 +13,12 @@ Fitiva is a web app for personalized workout planning serving regular users and 
 - **DevOps**: Docker Compose
 
 ### ITR1 Features
-✅ User/trainer authentication  
-✅ Fitness profile management  
-✅ Trainer program creation with exercises  
-✅ Program browsing  
-✅ Full dark mode support  
+✅ User/trainer authentication
+✅ Fitness profile management
+✅ Trainer program creation with default/custom exercises
+✅ Trainer view: Program editing and deletion
+✅ Program browsing and adding to the schedule
+✅ Full light/dark theme support
 
 **Navigation**: [Architecture](#architecture) | [Structure](#structure) | [Setup](#setup)
 
