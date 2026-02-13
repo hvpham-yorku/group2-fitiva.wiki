@@ -1,5 +1,29 @@
 # Codebase Structure
 
+### Frontend Structure
+```
+frontend/src/
+├── app/                    # Next.js pages (routes)
+├── components/             # Reusable UI components
+├── contexts/               # React Context providers
+└── library/                # Utilities and API clients
+```
+
+### Backend Structure
+```
+backend/api/
+├── models.py               # Database models
+├── views.py                # API endpoints
+├── serializers.py          # Data validation
+├── urls.py                 # Route configuration
+├── authentication.py       # Custom auth classes
+└── tests/                  # Test suite
+    ├── test_authentication.py
+    ├── test_profiles.py
+    ├── test_workout_programs.py
+    └── ...
+```
+
 ## Frontend (`/frontend/src/`)
 
 ### Pages (`/app/`)
@@ -768,31 +792,3 @@ curl http://localhost:8000/api/auth/me/ -b cookies.txt
 - `manage.py` - Django CLI
 - `.env` - Database credentials
 - `settings.py` - Django configuration
-
----
-
-## File Organization
-
-### Frontend Structure
-```
-frontend/src/
-├── app/                    # Next.js pages (routes)
-├── components/             # Reusable UI components
-├── contexts/               # React Context providers
-└── library/                # Utilities and API clients
-```
-
-### Backend Structure
-```
-backend/api/
-├── models.py               # Database models
-├── views.py                # API endpoints
-├── serializers.py          # Data validation
-├── urls.py                 # Route configuration
-├── authentication.py       # Custom auth classes
-└── tests/                  # Test suite
-    ├── test_authentication.py
-    ├── test_profiles.py
-    ├── test_workout_programs.py
-    └── ...
-```
