@@ -54,4 +54,4 @@ docker-compose exec backend python manage.py migrate
 
 ## Support
 For any deployment issues, check the [Setup Guide](Setup) or please contact the development team.
-(preferably Ege Yesilyurt (egeyesss) - 219701739)
+(preferably Ege Yesilyurt (egeyesss) - 219701739 - egeyesss@my.yorku.ca)
