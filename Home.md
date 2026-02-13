@@ -37,8 +37,8 @@ docker-compose exec backend python manage.py migrate
 
 ## Documentation
 
-📖 [Setup & Installation](Setup) - Complete deployment guide  
 🏗️ [Architecture](Architecture) - System design and data flow  
+📖 [Setup & Installation](Setup) - Complete deployment guide  
 📂 [Structure](Structure) - Codebase organization  
 🔌 [API Documentation](API-Documentation) - Backend endpoints  
 🧪 [Testing](Testing) - Running and writing tests  
