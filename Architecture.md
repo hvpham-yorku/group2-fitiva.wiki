@@ -29,6 +29,9 @@ Fitiva follows a **three-tier architecture** with clear separation of concerns:
 
 ## Three-Tier Architecture
 
+### Architecture Sketch:
+
+
 ### 1. Frontend Layer (Port 3000)
 **Technology**: Next.js 16.1.6 with TypeScript
 
