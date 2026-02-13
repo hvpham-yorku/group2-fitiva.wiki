@@ -1,38 +1,24 @@
 # Architecture
 
-## System Diagram
-![Architecture](your-sketch-image.png)
+## System Overview
 
-## Three-Tier Architecture
+Fitiva follows a **three-tier architecture** with clear separation of concerns:
 
-### Frontend (Port 3000)
-- Next.js 16.1.6 with TypeScript
-- React Context for state management
-- Custom CSS with theming support
-
-### Backend (Port 8000)
-- Django REST Framework
-- Session-based authentication
-- RESTful JSON APIs
-
-### Database (Port 3307)
-- MySQL 8.0
-- Django ORM for data access
-
-## Key Dependencies
-
-**Frontend → Backend**
-- HTTP requests to `/api/*` endpoints
-- Session cookie authentication
-- JSON data exchange
-
-**Backend → Database**
-- mysqlclient 2.2.0 driver
-- ORM queries and migrations
-
-## Data Flow Example (Program Creation)
-1. Trainer fills form at `/create-program`
-2. POST to `/api/programs/` with nested data
-3. Django creates WorkoutPlan + nested Sections/Exercises/Sets
-4. Returns full program data
-5. Redirect to `/trainer-programs`
+┌─────────────────┐
+│ Frontend │ Next.js (Port 3000)
+│ React + TS │ - UI Components
+└────────┬────────┘ - Client State
+│
+│ HTTP/JSON
+▼
+┌─────────────────┐
+│ Backend │ Django REST (Port 8000)
+│ Python + DRF │ - Business Logic
+└────────┬────────┘ - Authentication
+│ - API Endpoints
+│ ORM
+▼
+┌─────────────────┐
+│ Database │ MySQL (Port 3307)
+│ Relational │ - User Data
+└─────────────────┘ - Workout Plans
