@@ -22,6 +22,7 @@ Fitiva is a web app for personalized workout planning serving regular users and 
 ✅ Full light/dark theme support  
 
 ### Quick Start
+
 ```bash
 git clone https://github.com/hvpham-yorku/project-group-2-fitiva.git
 cd project-group-2-fitiva
@@ -30,4 +31,28 @@ docker-compose up --build
 docker-compose exec backend python manage.py migrate
 ```
 
-asfasfa
+**Access at**: http://localhost:3000
+
+---
+
+## Documentation
+
+📖 [Setup & Installation](Setup) - Complete deployment guide  
+🏗️ [Architecture](Architecture) - System design and data flow  
+📂 [Structure](Structure) - Codebase organization  
+🔌 [API Documentation](API-Documentation) - Backend endpoints  
+🧪 [Testing](Testing) - Running and writing tests  
+
+---
+
+## Quick Links
+- [View Source Code](https://github.com/hvpham-yorku/project-group-2-fitiva)
+- [Report Issues](https://github.com/hvpham-yorku/project-group-2-fitiva/issues)
+- [Frontend README](../frontend/README.md)
+- [Backend Models](../backend/api/models.py)
+
+---
+
+## Support
+For any deployment issues, check the [Setup Guide](Setup) or please contact the development team.
+(preferably Ege Yesilyurt (egeyesss) - 219701739)
