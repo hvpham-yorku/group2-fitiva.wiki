@@ -36,7 +36,7 @@ docker-compose exec backend python manage.py migrate
 ---
 
 ## Documentation
-
+🏠 [Home](Home) - Introduction to Fitiva
 🏗️ [Architecture](Architecture) - System design and data flow  
 📖 [Setup & Installation](Setup) - Complete deployment guide  
 📂 [Structure](Structure) - Codebase organization  
