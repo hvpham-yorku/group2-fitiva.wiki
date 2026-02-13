@@ -189,21 +189,3 @@ docker-compose restart backend
 docker-compose down -v
 docker-compose up --build
 ```
-
----
-
-## Best Practices
-
-### Test Naming
-- ✅ `test_user_signup_success` - Clear and descriptive
-- ❌ `test1` - Unclear purpose
-
-### Test Independence
-- Each test should run independently
-- Use `setUp()` for test data
-- Don't rely on test execution order
-
-### Assertions
-- Test one thing per test
-- Use descriptive assertion messages
-- Check both success and failure cases
