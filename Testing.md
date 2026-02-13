@@ -20,12 +20,17 @@ Fitiva has **40 comprehensive unit tests** covering all major backend functional
 ```docker-compose exec backend python manage.py test api```
 
 **Expected Output:**
+
 Found 40 test(s).
+
 Creating test database for alias 'test_fitiva_db'...
+
 ........................................
+
 Ran 40 tests in 6.023s
 
 OK
+
 Destroying test database for alias 'test_fitiva_db'...
 
 ---
@@ -36,6 +41,7 @@ See each test name as it runs:
 ```docker-compose exec backend python manage.py test api --verbosity=2```
 
 **Sample Output:**
+
 test_user_signup_success (api.tests.test_authentication.UserSignupTests) ... ok
 test_trainer_signup_success (api.tests.test_authentication.UserSignupTests) ... ok
 test_create_workout_program_as_trainer (api.tests.test_workout_programs.WorkoutProgramTests) ... ok
