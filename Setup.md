@@ -7,7 +7,7 @@
 
 ---
 
-## Quick Start
+## Instructions
 
 ### 1. Clone & Checkout
 ```bash
@@ -34,3 +34,7 @@ curl http://localhost:8000/api/auth/csrf/
 # Check frontend is running
 You can simply go to http://localhost:3000 on ur browser.
 ```
+
+### 5. Access Application
+- Frontend: http://localhost:3000/
+- Backend API: http://localhost:8000/api/
