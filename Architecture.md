@@ -113,3 +113,99 @@ Frontend → POST /api/auth/signup/
 - Creates CustomUser + UserProfile
 - Returns user data + session cookie
 - Frontend redirects to /profile-setup
+
+
+### Example 2: Creating a Workout Program (Trainer)
+- Trainer at /create-program
+- Adds exercises with sets
+```
+Frontend → POST /api/programs/
+{
+"name": "Beginner Strength",
+"focus": ["strength"],
+"sections": [
+{
+"format": "Monday",
+"exercises": [
+{
+"name": "Push-ups",
+"sets": [
+{"set_number": 1, "reps": 10, "rest": 60}]}]}]}
+```
+- Backend creates WorkoutPlan
+- Creates nested ProgramSection → Exercise → ExerciseSet
+- Returns full program with IDs
+- Redirect to /trainer-programs
+
+
+### Example 3: Getting Recommendations
+- User at /browse-programs
+```Frontend → GET /api/recommendations/```
+- Backend:
+- Gets user's fitness_focus from UserProfile
+- Filters WorkoutPlan where focus overlaps
+- Returns matching programs
+- Frontend displays personalized list
+
+---
+
+## Key Design Decisions
+
+### Session-Based Auth (Not JWT)
+**Why?**
+- Simpler for same-domain setup
+- Django handles session management
+- CSRF protection built-in
+- Easy logout (server-side session deletion)
+
+### Soft Delete for Programs
+Programs have `is_deleted` flag instead of actual deletion:
+- Preserves user workout history
+- Trainers can't break user schedules
+- Analytics remain intact
+
+### Nested Serializers
+WorkoutPlan includes full nested structure:
+- Reduces API calls (one request gets everything)
+- Easier to render in UI
+- Transaction safety (create all or none)
+
+### Default Exercises
+`ExerciseTemplate` with `is_default=True`:
+- Shared library for all trainers
+- Trainers can create custom exercises
+- Reduces duplication
+
+---
+
+## Technology Choices
+
+| Component | Technology | Reason |
+|-----------|-----------|--------|
+| Frontend Framework | Next.js | SSR, routing, React ecosystem |
+| UI Library | React | Component-based, large community |
+| Language | TypeScript | Type safety, better DX |
+| Backend Framework | Django | Rapid development, ORM, admin |
+| API Style | REST | Simple, standard, well-documented |
+| Database | MySQL | Relational data, ACID compliance |
+| Containerization | Docker | Consistent environments |
+
+---
+
+## Security Considerations
+
+- ✅ CSRF tokens on all POST requests
+- ✅ Password validation (length, complexity)
+- ✅ Session-based authentication
+- ✅ Protected routes (frontend + backend)
+- ✅ SQL injection prevention (ORM)
+- ✅ XSS prevention (React escapes by default)
+
+---
+
+## Performance Optimizations
+
+- Server-side rendering for initial loads
+- Database indexing on foreign keys
+- `.select_related()` to reduce queries
+- React Context for global state (no prop drilling)
