@@ -49,8 +49,6 @@ docker-compose exec backend python manage.py migrate
 ## Quick Links
 - [View Source Code](https://github.com/hvpham-yorku/project-group-2-fitiva)
 - [Report Issues](https://github.com/hvpham-yorku/project-group-2-fitiva/issues)
-- [Frontend README](../frontend/README.md)
-- [Backend Models](../backend/api/models.py)
 
 ---
 
