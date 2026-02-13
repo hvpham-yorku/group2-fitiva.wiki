@@ -52,7 +52,7 @@ test_create_workout_program_as_trainer (api.tests.test_workout_programs.WorkoutP
 
 ### Run Specific Test File
 
-(bash)
+```bash
 # Authentication tests only
 docker-compose exec backend python manage.py test api.tests.test_authentication
 
@@ -61,23 +61,22 @@ docker-compose exec backend python manage.py test api.tests.test_profiles
 
 # Program tests only
 docker-compose exec backend python manage.py test api.tests.test_workout_programs
-(bash)
+```
 
 ---
 
 ### Run Specific Test Class
-
-(bash)
+```
 docker-compose exec backend python manage.py test api.tests.test_authentication.UserSignupTests
-(bash)
+```
 
 ---
 
 ### Run Single Test
 
-(bash)
+```
 docker-compose exec backend python manage.py test api.tests.test_authentication.UserSignupTests.test_user_signup_success
-(bash)
+```
 
 ---
 
@@ -161,9 +160,9 @@ Django automatically creates a test database:
 
 **Keep test database between runs (faster):**
 
-(bash)
+```
 docker-compose exec backend python manage.py test api --keepdb
-(bash)
+```
 
 ---
 
@@ -171,7 +170,7 @@ docker-compose exec backend python manage.py test api --keepdb
 
 ### Tests Fail to Run
 
-(bash)
+```bash
 # Check if backend container is running
 docker-compose ps
 
@@ -180,16 +179,16 @@ docker-compose logs backend
 
 # Restart backend
 docker-compose restart backend
-(bash)
+```
 
 ### Database Errors
 
-(bash)
+```bash
 # Tests use a separate test database
 # If issues persist, rebuild containers
 docker-compose down -v
 docker-compose up --build
-(bash)
+```
 
 ---
 
