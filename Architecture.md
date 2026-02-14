@@ -97,6 +97,7 @@ Fitiva follows a **three-tier architecture** with clear separation of concerns:
 - `workout_sessions` - Completed workouts
 
 ---
+<img width="1600" height="244" alt="image" src="https://github.com/user-attachments/assets/26817571-1cc2-44dd-b5b9-613011ca7cdc" />
 
 ## Data Flow Examples
 
