@@ -77,7 +77,7 @@ Fitiva follows a **three-tier architecture** with clear separation of concerns:
 ![11](https://github.com/user-attachments/assets/c3a1fe53-4b7e-4f39-8ea2-52f2749ce685)
 ![22](https://github.com/user-attachments/assets/0b3c5e5d-27fd-4fdf-8201-ec308ac2572d)
 ![33](https://github.com/user-attachments/assets/e6b6110e-e6bf-4235-8f07-2bc85b75f7c7)
-
+<img width="2773" height="1480" alt="44" src="https://github.com/user-attachments/assets/840d7403-1e88-4976-823c-ce21a448159e" />
 
 ---
 
