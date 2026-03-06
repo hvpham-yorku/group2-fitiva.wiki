@@ -21,6 +21,14 @@ Fitiva is a web app for personalized workout planning serving regular users and 
 ✅ Workout session tracking  
 ✅ Full light/dark theme support  
 
+### ITR2 Features
+✅ Post-workout feedback submission  
+✅ Aggregated client feedback analytics for trainers  
+✅ Training trend analysis (total workouts, total time, streak)  
+✅ Progress summary dashboard with key performance metrics  
+✅ Weekly activity visualization on the dashboard  
+✅ Automatic training statistics updates after workout completion
+
 ### Quick Start
 
 ```bash
