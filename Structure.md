@@ -717,6 +717,31 @@ Returns schedule with 4-week calendar events.
 
 ---
 
+### Program Feedback
+
+#### Get Program Feedback
+**Endpoint:** `GET /api/trainer/programs/<program_id>/feedback/`
+
+**Response (200 OK):**
+```json
+{
+  "program_id": 9,
+  "program_name": "Test Program",
+  "total_responses": 9,
+  "avg_difficulty": 4.33,
+  "avg_fatigue": 4.56,
+  "pain_reported_count": 7,
+  "weekly_trends": [
+    {"week": "2026-W08", "avg_difficulty": 4.2, "response_count": 2},
+    {"week": "2026-W09", "avg_difficulty": 4.3, "response_count": 7}
+  ],
+  "entries": [...]
+}
+```
+#### Trainer must be the program owner or return 404
+
+----
+
 ## Error Responses
 
 ### 400 Bad Request
