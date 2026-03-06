@@ -1,7 +1,7 @@
 # Testing
 
 ## Overview
-Fitiva has **46 comprehensive unit tests** covering all major backend functionality.
+Fitiva includes 40+ unit tests covering all major backend and frontend functionality.
 
 **Test Coverage:**
 - ✅ Authentication (8 tests)
