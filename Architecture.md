@@ -102,7 +102,18 @@ Fitiva follows a **three-tier architecture** with clear separation of concerns:
 - `exercise_templates` - Reusable exercise library
 - `user_schedules` - User workout calendars
 - `workout_sessions` - Completed workouts
+---
+## Iteration 2 Architectural Updates
 
+No major architectural changes were introduced in Iteration 2.
+
+The system continues to follow the same three-layer architecture:
+
+- Frontend: Next.js / React
+- Backend: Django REST API
+- Database: MySQL
+
+New features such as workout feedback, training trend analytics, and the progress dashboard were implemented within the existing architecture without modifying the overall system design.
 ---
 
 ## Data Flow Examples
