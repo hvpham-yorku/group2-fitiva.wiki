@@ -66,7 +66,7 @@ docker-compose exec backend python manage.py test api.tests.test_workout_program
 ```
 ---
 
-## Setup & Installation
+## Iteration2: Setup & Installation
 
 These setup instructions apply to both Iteration 1 and Iteration 2.  
 All new features introduced in Iteration 2 (training analytics, feedback system, and dashboard improvements) run within the same Docker environment and require no additional setup steps.
