@@ -36,6 +36,10 @@ backend/api/
 - `trainer-programs/page.tsx` - Browse programs
 - `browse-programs/page.tsx` - User program discovery
 - `schedule/page.tsx` - Workout calendar
+- `add-exercise/page.tsx` - Trainer custom exercise creation
+- `edit-program/[id]/page.tsx` - Trainer program editing
+- `program/[id]/page.tsx` - Program detail view
+- `profile/page.tsx` - Profile redirect/helper page
 
 ### Core (`/library/` & `/contexts/`)
 - `library/api.ts` - API client (authAPI, profileAPI, programAPI)
