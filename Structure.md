@@ -96,8 +96,9 @@ backend/api/
 - `test_recommendations.py` - Recommendation algorithm tests
 - `test_schedules.py` - Schedule generation tests
 - `test_workout_sessions.py` - Session tracking tests
+- `test_feedback.py` - Program feedback tests
 
-**40 total tests** covering all major features
+**46 total tests** covering all major features
 
 ---
 
