@@ -1,7 +1,7 @@
 # Testing
 
 ## Overview
-Fitiva has **40 comprehensive unit tests** covering all major backend functionality.
+Fitiva has **46 comprehensive unit tests** covering all major backend functionality.
 
 **Test Coverage:**
 - ✅ Authentication (8 tests)
@@ -11,6 +11,7 @@ Fitiva has **40 comprehensive unit tests** covering all major backend functional
 - ✅ Recommendations (2 tests)
 - ✅ Schedules (2 tests)
 - ✅ Workout Sessions (2 tests)
+- ✅ Program Feedback (6 tests)
 
 ---
 
@@ -21,13 +22,13 @@ Fitiva has **40 comprehensive unit tests** covering all major backend functional
 
 **Expected Output:**
 
-Found 40 test(s).
+Found 46 test(s).
 
 Creating test database for alias 'test_fitiva_db'...
 
 ........................................
 
-Ran 40 tests in 6.023s
+Ran 46 tests in 6.023s
 
 OK
 
@@ -87,12 +88,14 @@ Tests are organized in `backend/api/tests/`:
 backend/api/tests/
 ├── init.py
 ├── test_authentication.py # Signup, login, logout
-├── test_profiles.py # Profile CRUD operations
 ├── test_exercise_templates.py # Exercise library management
+├── test_profiles.py # Profile CRUD operations
+├── test_feedback.py # Program Feedback 
 ├── test_workout_programs.py # Program creation & editing
 ├── test_recommendations.py # Recommendation algorithm
 ├── test_schedules.py # Schedule generation
 └── test_workout_sessions.py # Session tracking
+
 ```
 
 
@@ -148,6 +151,14 @@ backend/api/tests/
 ### Workout Session Tests (test_workout_sessions.py)
 - ✅ Start workout session
 - ✅ Complete workout session with duration
+
+### Program Feedback Tests (test_feedback.py)
+- ✅ Trainer accesses own program feedback 
+- ✅ Non-trainer gets 403 Forbidden
+- ✅ Cross-trainer access blocked
+- ✅ Empty program handled 
+- ✅ Weekly trends by ISO week 
+- ✅ Pain report counting 
 
 ---
 
