@@ -101,6 +101,8 @@ backend/api/
 - `test_schedules.py` - Schedule generation tests
 - `test_workout_sessions.py` - Session tracking tests
 - `test_feedback.py` - Program feedback tests
+- `test_summary_dashboard.py` - Dashboard analytics and summary metrics tests  
+- `test_workoutcompletion.py` - Workout completion logic tests  
 
 **46 total tests** covering all major features
 
