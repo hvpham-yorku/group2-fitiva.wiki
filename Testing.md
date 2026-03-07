@@ -1,17 +1,19 @@
 # Testing
 
 ## Overview
-Fitiva includes 40+ unit tests covering all major backend and frontend functionality.
+Fitiva includes 130 unit tests covering all major backend and frontend functionality.
 
 **Test Coverage:**
-- ✅ Authentication (8 tests)
+- ✅ Authentication (14 tests)
 - ✅ User Profiles (9 tests)
 - ✅ Exercise Templates (4 tests)
 - ✅ Workout Programs (7 tests)
 - ✅ Recommendations (2 tests)
-- ✅ Schedules (2 tests)
+- ✅ Schedules (76 tests)
 - ✅ Workout Sessions (2 tests)
-- ✅ Program Feedback (6 tests)
+- ✅ Workout completion (3 tests)
+- ✅ Program Feedback (8 tests)
+- ✅ Training trends (12 tests)
 
 ---
 
@@ -22,13 +24,13 @@ Fitiva includes 40+ unit tests covering all major backend and frontend functiona
 
 **Expected Output:**
 
-Found 46 test(s).
+Found 137 test(s).
 
 Creating test database for alias 'test_fitiva_db'...
 
 ........................................
 
-Ran 46 tests in 6.023s
+Ran 137 tests in 8.023s
 
 OK
 
@@ -90,11 +92,13 @@ backend/api/tests/
 ├── test_authentication.py # Signup, login, logout
 ├── test_exercise_templates.py # Exercise library management
 ├── test_profiles.py # Profile CRUD operations
-├── test_feedback.py # Program Feedback 
+├── test_workoutcompletion.py # workout completion 
 ├── test_workout_programs.py # Program creation & editing
-├── test_recommendations.py # Recommendation algorithm
-├── test_schedules.py # Schedule generation
-└── test_workout_sessions.py # Session tracking
+├── test_recommendations.py # Recommendation algorithm 
+├── test_schedules.py # Schedule generation 
+├── test_summary_dashboard.py # Schedule generation 
+├── test_training_trends.py # training trends 
+└── test_workout_sessions.py # Session tracking 
 
 ```
 
@@ -159,6 +163,21 @@ backend/api/tests/
 - ✅ Empty program handled 
 - ✅ Weekly trends by ISO week 
 - ✅ Pain report counting 
+
+### Program Feedback Tests (test_feedback.py)
+- ✅ Retrieve completed workout history for authenticated user
+- ✅ Return only logged in user’s sessions
+- ✅ Exclude incomplete workout sessions
+- ✅ Order sessions by newest date first 
+- ✅ Include required response fields
+- ✅ Verify total count matches returned sessions 
+- ✅ Handle empty workout history
+- ✅ Reject unauthenticated access (401)
+- ✅ Filter sessions with start date parameter
+- ✅ Filter sessions with end date parameter
+- ✅ Filter sessions within start and end date range 
+- ✅ Handle sessions with missing plan name safely
+
 
 ---
 
