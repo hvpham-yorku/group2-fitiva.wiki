@@ -17,11 +17,7 @@ backend/api/
 ├── serializers.py          # Data validation
 ├── urls.py                 # Route configuration
 ├── authentication.py       # Custom auth classes
-└── tests/                  # Test suite
-    ├── test_authentication.py
-    ├── test_profiles.py
-    ├── test_workout_programs.py
-    └── ...
+└── ...
 ```
 
 ## Frontend (`/frontend/src/`)
@@ -92,19 +88,12 @@ backend/api/
 - `UserScheduleSerializer` - Multi-program calendar
 - `WorkoutSessionSerializer` - Session tracking
 
-### Tests (`api/tests/`)
-- `test_authentication.py` - Signup, login, logout tests
-- `test_profiles.py` - Profile CRUD tests
-- `test_exercise_templates.py` - Exercise library tests
-- `test_workout_programs.py` - Program creation, editing, deletion
-- `test_recommendations.py` - Recommendation algorithm tests
-- `test_schedules.py` - Schedule generation tests
-- `test_workout_sessions.py` - Session tracking tests
-- `test_feedback.py` - Program feedback tests
-- `test_summary_dashboard.py` - Dashboard analytics and summary metrics tests  
-- `test_workoutcompletion.py` - Workout completion logic tests  
+### Tests (`backend/tests/`)
+- `test_userStory1_1.py` - Signup, login, logout tests (User Story 1.1)
+- `test_userStory1_2.py` - User Story 1.2 tests
+- ... etc
 
-**46 total tests** covering all major features
+**121 total tests** in 23 files covering all major features
 
 ---
 
