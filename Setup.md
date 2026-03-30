@@ -137,66 +137,37 @@ http://localhost:8000/admin/
 
 ## Step 9: Running the Tests
 
-### What is the difference between unit and integration tests?
+### Understanding the Test Folder
 
-Unit tests (`tests/unit/`) test one piece of logic in isolation.
-They do not depend on the real MySQL database — Django creates a
-temporary test database automatically for each run and destroys it
-afterwards. These tests verify things like:
-- API returns 403 when a user is not authenticated
-- Signup rejects invalid email formats
-- Pain day calculation returns the correct day name
-- Schedule generator produces the right number of workout days
+Our tests are organized by User Story to ensure full coverage of every feature requirement. Each test file contains a mix of unit and integration logic to verify both individual functions and end-to-end API flows.
 
-Integration tests (`tests/integration/`) test that multiple real
-components work together end-to-end using the actual MySQL database.
-They verify things like:
-- `WorkoutPlan.objects.create()` actually writes to MySQL
-- `Repository.get_all_users()` correctly reads back from MySQL
-- Soft-deleting a plan persists `is_deleted=True` in the real DB
+**Unit Tests:** Focus on isolated logic, such as ensuring the system awards the correct number of points for a workout or verifying that the schedule generator calculates rest days accurately.
 
-In short: unit tests check that the logic is correct,
-integration tests check that the database actually works
-with that logic.
+**Integration Tests:** Verify that multiple components work together, such as ensuring a completed workout session correctly triggers badge rewards and updates your training history in the database.
 
+We use an in-memory SQLite database for testing. This temporary database is created at the start of the run and destroyed immediately after completion.
 ---
 
-### Run ALL tests (unit + integration):
+### Run ALL tests (in detail with --verbosity=2):
 
 ```bash
-docker compose exec backend python manage.py test tests
+docker compose exec backend python manage.py test --verbosity=2
 ```
 
-### Run ONLY unit tests:
+### Run a specific user story test:
 
 ```bash
-docker compose exec backend python manage.py test tests.unit
+# Example: Run tests only for User Story 3.1 (Record Workout Completion)
+docker compose exec backend python manage.py test tests.test_userStory3_1
+
+# Example: Run tests only for User Story 4.2 (Unlock Badges)
+docker compose exec backend python manage.py test tests.test_userStory4_2
 ```
 
-### Run ONLY integration tests:
-
-```bash
-docker compose exec backend python manage.py test tests.integration
-```
-
-### Run a specific test file:
-
-```bash
-docker compose exec backend python manage.py test tests.unit.test_authentication
-docker compose exec backend python manage.py test tests.unit.test_profiles
-docker compose exec backend python manage.py test tests.integration.test_db
-```
-
-### Run with verbose output:
-
-```bash
-docker compose exec backend python manage.py test tests --verbosity=2
-```
-
-Expected result: 153 tests, all passing (OK)
+Expected result: 121 tests, all passing (OK).
 
 > **Note:** Lines like `Forbidden: /api/auth/me/` and `Bad Request: /api/...`
-> that appear during the test run are **NORMAL**. These are intentional
+> that might appear during the test run are **NORMAL**. These are intentional
 > error-case tests verifying that the API correctly rejects invalid
 > requests. They are not failures. Only the final line matters — it
 > should say **OK**.
