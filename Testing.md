@@ -309,3 +309,5 @@ docker-compose up --build
 RANT ALL PRIVILEGES ON `test_fitiva_db`.* TO 'fitiva_user'@'%';
 FLUSH PRIVILEGES;
 EXIT;
+
+---
