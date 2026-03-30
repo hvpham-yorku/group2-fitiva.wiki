@@ -15,13 +15,8 @@ Make sure the following are installed on your machine before starting:
 > If you downloaded the ZIP from the GitHub tag, skip this step.
 > Just unzip the folder and open a terminal inside it.
 
-1. Go to the project's GitHub page
-2. Click the green "Code" button
-3. Copy the HTTPS URL
-4. Open a terminal and run:
-
 ```bash
-git clone <paste-url-here>
+git clone https://github.com/hvpham-yorku/group2-fitiva.git
 cd project-group-2-fitiva
 ```
 
