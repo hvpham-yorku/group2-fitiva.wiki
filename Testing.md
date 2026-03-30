@@ -74,7 +74,7 @@ docker-compose exec backend python manage.py test tests.test_userStory2_1
 
 # US 4.5 – Trainer-Hosted Challenges
 docker-compose exec backend python manage.py test tests.test_userStory4_5
-
+```
 
 ---
 
@@ -96,6 +96,7 @@ docker-compose exec backend python manage.py test api.tests.test_authentication.
 ## Test Structure
 
 Tests are organized in `backend/api/tests/`:
+
 ```
 backend/tests/
 ├── test_userStory1_1.py  # US 1.1 – Register & Log In
