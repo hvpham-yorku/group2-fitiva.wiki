@@ -44,7 +44,7 @@ Fitiva is a web app for personalized workout planning serving regular users and 
 ```bash
 git clone https://github.com/hvpham-yorku/project-group-2-fitiva.git
 cd project-group-2-fitiva
-git checkout ITR1
+git checkout ITR3
 docker-compose up --build
 docker-compose exec backend python manage.py migrate
 ```
