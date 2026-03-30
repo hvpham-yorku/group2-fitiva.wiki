@@ -120,6 +120,7 @@ New features such as workout feedback, training trend analytics, and the progres
 ## Iteration 3 Architectural Updates
 
 No major architectural changes were introduced in Iteration 3.
+
 A revised architecture diagram that shows the seams we used for testing with our integration tests.
 ![Revised architecture](https://github.com/user-attachments/assets/9678e8b7-ebfd-406a-be04-362bf81c1ea5)
 
