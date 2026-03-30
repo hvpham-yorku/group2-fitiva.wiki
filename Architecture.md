@@ -117,6 +117,19 @@ New features such as workout feedback, training trend analytics, and the progres
 
 ---
 
+## Iteration 3 Architectural Updates
+
+No major architectural changes were introduced in Iteration 3.
+
+The system continues to follow the same three-layer architecture:
+
+- Frontend: Next.js / React
+- Backend: Django REST API
+- Database: MySQL
+New features such as workout feedback, training trend analytics, and the progress dashboard were implemented within the existing architecture without modifying the overall system design.
+
+---
+
 ## Data Flow Examples
 
 ### Example 1: User Signup
