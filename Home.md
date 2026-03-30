@@ -13,21 +13,31 @@ Fitiva is a web app for personalized workout planning serving regular users and 
 - **DevOps**: Docker Compose
 
 ### ITR1 Features
-✅ User/trainer authentication  
-✅ Fitness profile management  
-✅ Trainer program creation with default/custom exercises  
-✅ Trainer view: Program editing and deletion (soft delete)  
-✅ Program browsing and adding to schedule  
-✅ Workout session tracking  
-✅ Full light/dark theme support  
+- ✅ User/trainer authentication (US 1.1)  
+- ✅ Fitness profile management (US 1.2)  
+- ✅ Trainer program creation with default/custom exercises (US 1.3) 
+- ✅ Trainer view: Program editing and deletion (soft delete) (US 1.3) 
+- ✅ Program browsing and adding to schedule (US 1.4, US 1.5, US 1.7)  
+- ✅ Workout session tracking (US 3.1)  
+- ✅ Full light/dark theme support (Architecture)  
 
 ### ITR2 Features
-✅ Post-workout feedback submission  
-✅ Aggregated client feedback analytics for trainers  
-✅ Training trend analysis (total workouts, total time, streak)  
-✅ Progress summary dashboard with key performance metrics  
-✅ Weekly activity visualization on the dashboard  
-✅ Automatic training statistics updates after workout completion
+- ✅ Post-workout feedback submission (US 2.1)  
+- ✅ Aggregated client feedback analytics for trainers (US 2.4)  
+- ✅ Training trend analysis (total workouts, total time, streak) (US 3.3)
+- ✅ Progress summary dashboard with key performance metrics  
+- ✅ Weekly activity visualization on the dashboard (US 3.3) 
+- ✅ Automatic training statistics updates after workout completion (US 3.3)
+
+### ITR3 Features
+- ✅ Gamification & Points (US 4.1)
+- ✅ Achievement System (US 4.2, 4.3)
+- ✅ Interactive Challenges (US 4.4, 4.5)
+- ✅ Workout History (US 3.2)
+- ✅ Missed Session Detection (US 3.5)
+- ✅ Schedule Explanations (US 2.2)
+- ✅ Schedule Control (US 2.5)
+
 
 ### Quick Start
 
